@@ -36,19 +36,19 @@ export function Testimonials() {
   const news = [
     {
       title: "Festi-Boulder - 2 años",
-      imagen: <img src="\festiboulder.jpg" className=" rounded-xl overflow-hidden w-full h-full object-cover" />,
+      imagen: <img src="\festiboulder.jpg" alt="Evento Festi-Boulder 2° aniversario PROYECT con escaladores y música" className=" rounded-xl overflow-hidden w-full h-full object-cover" />,
       date: "15 Noviembre 2025",
       description: "Festejamos nuestro 2° año, a pura fiesta y muchos bloques nuevos, no te quedes afuera !",
     },
     {
       title: "Nuevo horario !",
-      imagen: <img src="\Chuky.jpg" className="rounded-xl " />,
+      imagen: <img src="\Chuky.jpg" alt="Instructor Gonzalo Chuky enseñando técnica de escalada en clase de entrenamiento" className="rounded-xl " />,
       date: "13 Octubre 2025",
       description: "Nuevo horario para clases de entrenamiento los dias Martes y Jueves de 18.30 a 20.30hs",
     },
     {
       title: "Competencia Regional AEBA",
-      imagen: <img src="\Aeba.jpg" className="rounded-xl"/>,
+      imagen: <img src="\Aeba.jpg" alt="Competencia Regional AEBA 2025 en PROYECT La Plata con competidores escalando" className="rounded-xl"/>,
       date: "12 Julio 2025",
       description: "Fuimos Sede para la ultima fecha de 'El Circuito AEBA 2025'",
     },
