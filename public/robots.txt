@@ -1,0 +1,19 @@
+# Robots.txt para PROYECT Escalada - La Plata, Buenos Aires
+# https://www.proyect-escalada.com (localhost:3000 for development)
+
+User-agent: *
+Allow: /
+
+# Disallow admin or private areas (add if needed)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Crawl delay (optional, helps with server load)
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: http://localhost:3000/sitemap.xml
+
+# Note: Update URLs to production domain when deployed
+# Example: https://www.proyect-escalada.com/sitemap.xml
+
